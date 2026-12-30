@@ -36,7 +36,7 @@
 
   <div class="stage">
     <div class="loose a" aria-hidden="true"><i class="tile sky"><svg><use href="#i-person"/></svg></i>National ID</div>
-    <div class="loose b" aria-hidden="true"><i class="tile sun"><svg><use href="#i-card"/></svg></i>ATM card</div>
+    <div class="loose b" aria-hidden="true"><i class="tile violet"><svg><use href="#i-card"/></svg></i>ATM card</div>
     <div class="loose c" aria-hidden="true"><i class="tile rose"><svg><use href="#i-airplane"/></svg></i>Passport</div>
     <div class="phone" id="demo" role="group" aria-label="Passcode demo">
       <div class="lock" id="lock">
@@ -60,14 +60,21 @@
   <h2>One place for the things you keep photographing</h2>
   <ul class="tiles">
     <li><i class="tile sky"><svg><use href="#i-person"/></svg></i>ID cards</li>
-    <li><i class="tile violet"><svg><use href="#i-finger"/></svg></i>NIN</li>
-    <li><i class="tile sun"><svg><use href="#i-card"/></svg></i>Bank and ATM cards</li>
+    <li><i class="tile mint"><svg><use href="#i-finger"/></svg></i>NIN</li>
+    <li><i class="tile violet"><svg><use href="#i-card"/></svg></i>Bank and ATM cards</li>
     <li><i class="tile rose"><svg><use href="#i-airplane"/></svg></i>Passports</li>
-    <li><i class="tile mint"><svg><use href="#i-car"/></svg></i>Driver’s licences</li>
-    <li><i class="tile peach"><svg><use href="#i-key"/></svg></i>Logins</li>
+    <li><i class="tile peach"><svg><use href="#i-car"/></svg></i>Driver’s licences</li>
+    <li><i class="tile sun"><svg><use href="#i-key"/></svg></i>Logins</li>
     <li><i class="tile sky"><svg><use href="#i-doc"/></svg></i>Notes</li>
-    <li><i class="tile violet"><svg><use href="#i-image"/></svg></i>Photos and files</li>
+    <li><i class="tile mint"><svg><use href="#i-image"/></svg></i>Photos and files</li>
   </ul>
+  <ul class="shots" tabindex="0" aria-label="App screens">
+    <li><picture><source srcset="screens/home-dark.webp" media="(prefers-color-scheme: dark)"><img src="screens/home-light.webp" alt="The vault’s home screen, listing a login, NIN, national ID, savings card and passport" width="600" height="1290" loading="lazy"></picture>Everything in one searchable list</li>
+    <li><picture><source srcset="screens/id-dark.webp" media="(prefers-color-scheme: dark)"><img src="screens/id-light.webp" alt="A sample national ID with its photo, name and hidden ID number" width="600" height="1290" loading="lazy"></picture>The photo and the details together</li>
+    <li><picture><source srcset="screens/card-dark.webp" media="(prefers-color-scheme: dark)"><img src="screens/card-light.webp" alt="A sample bank card with copy buttons and a hidden CVV" width="600" height="1290" loading="lazy"></picture>Copy a number with one tap</li>
+    <li><picture><source srcset="screens/backup-dark.webp" media="(prefers-color-scheme: dark)"><img src="screens/backup-light.webp" alt="The backup screen with the recovery key switched on" width="600" height="1290" loading="lazy"></picture>Encrypted backups when you want them</li>
+  </ul>
+  <p class="note left">App screens with made-up data.</p>
 </section>
 
 <section class="band offline" id="security">

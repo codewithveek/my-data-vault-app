@@ -77,8 +77,8 @@
   });
   $('docs').innerHTML = [
     ['sky', 'person', 'National ID', 'Ada Example'],
-    ['violet', 'finger', 'My NIN', '••• •••• ••••'],
-    ['sun', 'card', 'Savings card', 'Example Bank'],
+    ['mint', 'finger', 'My NIN', '••• •••• ••••'],
+    ['violet', 'card', 'Savings card', 'Example Bank'],
     ['rose', 'airplane', 'Passport', 'Ada Example'],
   ].map(([c, i, name, sub]) => `<li><i class="tile ${c}">${icon(i)}</i><span>${name}<small>${sub}</small></span></li>`).join('');
   drawDots();
