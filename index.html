@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; font-src 'self'; img-src 'self' data:; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>My Data Vault</title>
-<meta name="description" content="Keep your ID card, NIN and ATM card details encrypted on your Android phone. No account, no server, no internet permission.">
+<meta name="description" content="Keep your ID card, NIN and ATM card details locked safely on your Android phone.">
 <meta property="og:title" content="My Data Vault">
-<meta property="og:description" content="Get your ID out of your gallery. An encrypted vault for Android that works entirely offline.">
+<meta property="og:description" content="Get your ID out of your gallery. Keep your documents locked on your phone.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://codewithveek.github.io/my-data-vault-app/preview.png">
 <meta name="theme-color" content="#e7e6fd" media="(prefers-color-scheme: light)">
@@ -29,9 +29,9 @@
 <section class="band hero">
   <div class="pitch">
     <h1>Get your ID out of your gallery</h1>
-    <p>My Data Vault keeps your ID card, NIN and ATM card details encrypted on your phone, behind a passcode only you know. No account. No server.</p>
+    <p>Keep your ID card, NIN and ATM card details locked on your phone, behind a passcode only you know.</p>
     <a class="btn get" href="https://github.com/codewithveek/my-data-vault-app/releases/latest/download/my-data-vault.apk"><svg><use href="#i-download"/></svg><span>Install for Android</span></a>
-    <p class="meta" data-meta>Free, for Android 8 and newer</p>
+    <p class="meta">Free for Android 8 and newer</p>
   </div>
 
   <div class="stage">
@@ -44,7 +44,6 @@
         <p id="say" role="status">At least 6 digits</p>
         <div class="dots" id="dots" aria-hidden="true"></div>
         <div class="keys" id="keys"></div>
-        <button class="try" id="try" type="button">Try 123456</button>
       </div>
       <div class="home" id="home" hidden>
         <h2 id="homeh" tabindex="-1">My vault</h2>
@@ -52,7 +51,6 @@
         <button class="btn small" id="relock" type="button"><svg><use href="#i-lock"/></svg>Lock</button>
       </div>
     </div>
-    <p class="note">A demo with made-up data. Don’t type a passcode you really use.</p>
   </div>
 </section>
 
@@ -72,76 +70,38 @@
     <li><picture><source srcset="screens/home-dark.webp" media="(prefers-color-scheme: dark)"><img src="screens/home-light.webp" alt="The vault’s home screen, listing a login, NIN, national ID, savings card and passport" width="600" height="1290" loading="lazy"></picture>Everything in one searchable list</li>
     <li><picture><source srcset="screens/id-dark.webp" media="(prefers-color-scheme: dark)"><img src="screens/id-light.webp" alt="A sample national ID with its photo, name and hidden ID number" width="600" height="1290" loading="lazy"></picture>The photo and the details together</li>
     <li><picture><source srcset="screens/card-dark.webp" media="(prefers-color-scheme: dark)"><img src="screens/card-light.webp" alt="A sample bank card with copy buttons and a hidden CVV" width="600" height="1290" loading="lazy"></picture>Copy a number with one tap</li>
-    <li><picture><source srcset="screens/backup-dark.webp" media="(prefers-color-scheme: dark)"><img src="screens/backup-light.webp" alt="The backup screen with the recovery key switched on" width="600" height="1290" loading="lazy"></picture>Encrypted backups when you want them</li>
   </ul>
-  <p class="note left">App screens with made-up data.</p>
 </section>
 
 <section class="band offline" id="security">
-  <div>
-    <h2>The app can’t go online</h2>
-    <p>It doesn’t ask Android for internet permission, so it has no way to send your documents anywhere. You can check this yourself in the app’s permissions list, in your phone’s settings.</p>
-  </div>
-  <dl>
-    <div><dt>Encrypted on the phone</dt><dd>Every file is locked with AES-256. Opening it takes your passcode and a second key held in your phone’s own secure storage.</dd></div>
-    <div><dt>Hidden from other apps</dt><dd>Screenshots are blocked, and the vault locks itself when you leave it.</dd></div>
-    <div><dt>Location removed</dt><dd>Photos lose their location data on the way in.</dd></div>
-  </dl>
-</section>
-
-<section class="band guess">
-  <div>
-    <h2>Wrong guesses cost time</h2>
-    <p>After five wrong passcodes, each further miss makes the wait longer. Easy ones such as 123456 or 112233 are refused from the start.</p>
-  </div>
-  <ol class="waits">
-    <li><b>30 sec</b><i></i></li><li><b>1 min</b><i></i></li><li><b>5 min</b><i></i></li><li><b>15 min</b><i></i></li><li><b>60 min</b><i></i></li>
-  </ol>
-</section>
-
-<section class="band backup" id="backup">
-  <h2>Back up to your own Drive</h2>
-  <p>The app makes one encrypted file. You choose where it goes from your phone’s share screen: Google Drive, OneDrive, Dropbox or anywhere else.</p>
-  <ol class="flow">
-    <li><i class="tile sky"><svg><use href="#i-lock"/></svg></i><b>Encrypted first</b>The file is locked before it leaves the app, so the storage company can’t read it.</li>
-    <li><i class="tile sun"><svg><use href="#i-cloud"/></svg></i><b>Saved by you</b>Backups aren’t automatic. Make a new one after you add something important.</li>
-    <li><i class="tile mint"><svg><use href="#i-key"/></svg></i><b>Opened with two things</b>Unless you turn the key off, restoring takes your passcode and a recovery key that you write down.</li>
-  </ol>
-</section>
-
-<section class="band limits">
-  <h2>Before you trust it with everything</h2>
+  <h2>Your documents stay with you</h2>
   <ul>
-    <li><b>Nobody can reset your passcode.</b> If you forget it, neither the vault nor its backups will open.</li>
-    <li><b>Keep the recovery key safe, and away from the backup.</b> Write it on paper. Without it, a backup protected by it stays shut.</li>
-    <li><b>Old photos stay where they were.</b> Make a backup and check that it restores. Then delete the originals from your gallery, Google Photos and the bin.</li>
-    <li><b>It’s new.</b> The app has automated tests but hasn’t had an independent security review.</li>
+    <li><b>Works offline</b>Your documents are kept on your phone, and only there unless you save a backup.</li>
+    <li><b>Hard to guess</b>Easy passcodes are refused, and wrong guesses mean a longer and longer wait.</li>
+    <li><b>Private on screen</b>The vault blocks screenshots and locks itself when you leave.</li>
   </ul>
 </section>
 
+<section class="band backup" id="backup">
+  <div>
+    <h2>Lost your phone? Not your documents</h2>
+    <p>Save a locked copy of your vault to Google Drive, OneDrive or Dropbox, and restore it on your next phone with your passcode and recovery key.</p>
+  </div>
+  <picture><source srcset="screens/backup-dark.webp" media="(prefers-color-scheme: dark)"><img src="screens/backup-light.webp" alt="The backup screen" width="600" height="1290" loading="lazy"></picture>
+</section>
+
 <section class="band install" id="install">
-  <div class="steps">
-    <h2>Three steps to install</h2>
-    <ol>
-      <li><b>Download the app</b> on your Android phone. On a computer? Open this page on your phone instead.</li>
-      <li><b>Open the file.</b> Android will ask you to allow installs from your browser, because the app isn’t on the Play Store. You can turn that off again afterwards.</li>
-      <li><b>Choose your passcode</b> and add your first document.</li>
-    </ol>
-  </div>
-  <div class="final">
-    <a class="btn get" href="https://github.com/codewithveek/my-data-vault-app/releases/latest/download/my-data-vault.apk"><svg><use href="#i-download"/></svg><span>Install for Android</span></a>
-    <p class="meta" data-meta>Free, for Android 8 and newer</p>
-    <p class="sum" id="sum" hidden>SHA-256 of the file<code id="hash"></code></p>
-    <p>To update, download the newer version and open it. <b>Don’t uninstall first:</b> that deletes your vault.</p>
-  </div>
+  <h2>Get My Data Vault</h2>
+  <ol>
+    <li><b>Download</b>Tap the button on your Android phone.</li>
+    <li><b>Open the file</b>If your phone asks, allow the install.</li>
+    <li><b>Choose a passcode</b>Pick one you’ll remember. It can’t be reset.</li>
+  </ol>
+  <a class="btn get" href="https://github.com/codewithveek/my-data-vault-app/releases/latest/download/my-data-vault.apk"><svg><use href="#i-download"/></svg><span>Install for Android</span></a>
 </section>
 </main>
 
-<footer class="band foot">
-  <span>My Data Vault</span>
-  <span>This page has no tracking or cookies. It asks GitHub for the latest version number.</span>
-  <a href="https://github.com/codewithveek/my-data-vault-app/releases">All releases</a>
-</footer>
+<footer class="band foot">My Data Vault</footer>
 <script src="page.js"></script>
 </body>
 </html>

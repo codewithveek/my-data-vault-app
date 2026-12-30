@@ -5,6 +5,6 @@ This repository holds the download page and the Android releases of My Data Vaul
 - **Page:** https://codewithveek.github.io/my-data-vault-app/
 - **App file:** see [Releases](https://github.com/codewithveek/my-data-vault-app/releases). Each release has one file, `my-data-vault.apk`.
 
-The page is plain HTML, CSS and JavaScript with no build step. The install button always points to the newest release, so publishing a release updates it.
+The page is plain HTML, CSS and JavaScript with no build step. The install button always downloads the newest release.
 
 The Poppins font is under the SIL Open Font License (`fonts/OFL.txt`). Icons are from [Ionicons](https://ionic.io/ionicons), under the MIT licence.
