@@ -34,7 +34,7 @@ nav a:hover{text-decoration:underline}
 .pitch .btn{margin-top:32px}
 .pitch .meta,.meta{font-size:.9375rem;color:var(--dim);margin-top:14px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:60px;padding:0 30px;border:0;border-radius:20px;background:var(--sky);color:var(--on);font:600 1.0625rem/1.2 Poppins,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:transform .15s}
-.get svg{width:28px;height:28px}
+.get svg{width:32px;height:32px}
 .btn:hover{transform:translateY(-2px)}
 .btn:active{transform:none}
 .btn[aria-disabled=true]{background:var(--card);color:var(--ink);cursor:default;transform:none}
