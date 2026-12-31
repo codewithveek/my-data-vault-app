@@ -3,7 +3,7 @@
 This repository holds the download page and the Android releases of My Data Vault, an offline, encrypted vault for personal documents. The app's source code is not here.
 
 - **Page:** https://codewithveek.github.io/my-data-vault-app/
-- **App file:** see [Releases](https://github.com/codewithveek/my-data-vault-app/releases). Each release has one file, `my-data-vault.apk`.
+- **App file:** see [Releases](https://github.com/codewithveek/my-data-vault-app/releases). Each release has `my-data-vault.apk` for most phones and `my-data-vault-older-phones.apk` for 32-bit phones.
 
 The page is plain HTML, CSS and JavaScript with no build step. The install button always downloads the newest release.
 
